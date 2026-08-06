@@ -4,7 +4,6 @@
 
 * dwm-attachbottom-6.3.diff
 * dwm-autostart-20210120-cb3f58a.diff
-* dwm-azerty-6.2.diff
 * dwm-movestack-20211115-a786211.diff
 * dwm-pertag-20200914-61bb8b2.diff
 * dwm-restartsig-20180523-6.2.diff
