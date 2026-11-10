@@ -31,13 +31,18 @@ static const Rule rules[] = {
 	 *	WM_CLASS(STRING) = instance, class
 	 *	WM_NAME(STRING) = title
 	 */
-	/* class           instance  title           tags mask  isfloating  monitor */
-	/* class           instance  title           tags mask  isfloating  isterminal  noswallow  monitor */
-	{ "Gimp",          NULL,     NULL,           0,         0,          0,           0,        -1 },
-	{ "firefox",       NULL,     NULL,           0,         0,          0,          -1,        -1 },
-	{ "st-256color",   NULL,     NULL,           0,         0,          1,           0,        -1 },
-	{ "vlc",           NULL,     NULL,           0,         0,          1,           0,        -1 },
-	{ NULL,            NULL,     "Event Tester", 0,         0,          0,           1,        -1 }, /* xev */
+	/* class                  instance      title           tags mask  isfloating  isterminal  noswallow  monitor */
+	{ "Gimp",                 NULL,         NULL,           0,         0,          0,           0,        -1 },
+	{ "Brave-origin",         NULL,         NULL,           1 << 0,    0,          0,          -1,        -1 },
+	{ "st-256color",          NULL,         NULL,           0,         0,          1,           0,        -1 },
+	{ "com.microsoft.VSCode", NULL,         NULL,           1 << 1,    0,          0,           0,        -1 },
+	{ NULL,                   "t3code",     NULL,           1 << 1,    0,          0,           0,        -1 },
+	{ "firefox",              NULL,         NULL,           1 << 2,    0,          0,          -1,        -1 },
+	{ NULL,                   "freetube",   NULL,           1 << 2,    0,          0,           0,        -1 },
+	{ "Electron",             NULL,         NULL,           1 << 3,    0,          0,           0,        -1 }, /* unpackaged `electron .` dev runs */
+	{ NULL,                   "aro-scrape", NULL,           1 << 3,    0,          0,           0,        -1 },
+	{ "vlc",                  NULL,         NULL,           0,         0,          1,           0,        -1 },
+	{ NULL,                   NULL,         "Event Tester", 0,         0,          0,           1,        -1 }, /* xev */
  };
 
 /* layout(s) */
