@@ -90,6 +90,7 @@ static const char *htop[]     = { "st", "-e", "htop", NULL };
 static const Key keys[] = {
 	/* modifier                     key        function        argument */
 	{ MODKEY,                       XK_d,      spawn,          {.v = dmenucmd } }, 
+	{ MODKEY|ShiftMask,             XK_d,      spawn,          SHCMD("notify-send -t 5000 -h string:x-dunst-stack-tag:clock \"$(date '+%A %d %B %Y')\" \"$(date '+%H:%M:%S')\"") },
 	{ MODKEY,                       XK_Return, spawn,          {.v = termcmd } },
 	{ MODKEY,                       XK_w,	   spawn,          {.v = fox } },
 	{ MODKEY|ShiftMask,             XK_w,	   spawn,          {.v = brave } },
